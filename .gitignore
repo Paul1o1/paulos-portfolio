@@ -1,0 +1,9 @@
+# Backup files from original template
+*.orig
+
+# Unused mirrored analytics asset
+haqt6iy0yx2eNjc5Yzc1NmY2MWI2OTVjZmMyNGZmYmI5/
+
+# Vercel & OS
+.vercel
+.DS_Store
