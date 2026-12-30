@@ -82,6 +82,23 @@ body.body--portfolio {
   color: var(--black);
 }
 
+body.body--home-hero {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-height: 100vh;
+  padding-top: var(--_spacing---side);
+  padding-bottom: var(--_spacing---side);
+  background-color: var(--gray);
+  color: var(--black);
+}
+
+.portfolio-hero--solo {
+  min-height: auto;
+  margin-bottom: 0;
+  width: 100%;
+}
+
 .portfolio-hero {
   min-height: 76vh;
   display: flex;
