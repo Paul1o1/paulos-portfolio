@@ -975,6 +975,74 @@ body.body--home-hero {
   }
 }
 
+/* Availability / Calendly booking */
+.availability-section {
+  width: 100%;
+  max-width: var(--_spacing---max-content-width);
+  margin: 0 auto;
+  padding: 3.5rem var(--_spacing---side) 4rem;
+  border-top: 1px solid var(--gray-50);
+  box-sizing: border-box;
+}
+
+.availability-header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 1.5rem;
+  margin-bottom: 1.75rem;
+}
+
+.availability-copy {
+  max-width: 44rem;
+}
+
+.availability-copy p {
+  font-family: var(--_typography---family--tertiary);
+  font-size: 1.05rem;
+  line-height: 1.6;
+  color: #333;
+  margin: 0.75rem 0 0;
+}
+
+.availability-embed {
+  width: 100%;
+  background: var(--white);
+  border: 1px solid var(--gray-50);
+  overflow: hidden;
+}
+
+.availability-embed .calendly-inline-widget {
+  width: 100%;
+  min-width: 320px;
+  height: 700px;
+}
+
+.footer-availability-copy {
+  font-family: var(--_typography---family--tertiary);
+  font-size: 0.95rem;
+  line-height: 1.55;
+  color: #444;
+  margin: 0.35rem 0 0.85rem;
+  max-width: 28rem;
+}
+
+.footer-calendly-wrap {
+  width: 100%;
+  max-width: var(--_spacing---max-content-width);
+  margin: 2.5rem auto 0;
+  padding: 0 var(--_spacing---side);
+  box-sizing: border-box;
+}
+
+body.body--home-hero .portfolio-hero--solo {
+  min-height: 82vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
 /* Responsive */
 @media (max-width: 991px) {
   .about-grid,
